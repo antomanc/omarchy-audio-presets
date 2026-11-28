@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "antomanc.audio-presets",
+  "name": "Audio Presets",
+  "version": "1.0.0",
+  "author": "antomanc",
+  "description": "Switch output and microphone together between saved presets, from the bar or a hotkey.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Audio Presets",
+    "description": "Switch output and microphone together between saved presets, from the bar or a hotkey.",
+    "category": "Audio",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
