@@ -72,6 +72,23 @@ omarchy-shell antomanc.audio-presets shortcuts
 omarchy-shell antomanc.audio-presets toggle        # open/close the panel
 ```
 
+## FAQ
+
+**How do I switch audio output and microphone together on Omarchy?**
+Save each setup (say, headset, or speakers with the webcam mic) as a preset, then pick it from the
+bar, a keyboard shortcut or `omarchy-shell antomanc.audio-presets apply <name>`. Audio that is
+already playing moves too.
+
+**Can I switch between headphones and speakers with a hotkey on Hyprland?**
+On Omarchy, yes: record a shortcut for each preset, or one for "next preset", in the panel. The
+plugin binds it in Hyprland at runtime without editing your config files.
+
+**My Bluetooth or USB headset gets a new ID every time it reconnects. Will the preset still work?**
+Yes. Presets match part of the device name, not its ID, and disconnected devices are skipped.
+
+**Does it work on plain Hyprland without Omarchy?**
+No. It is a plugin for Omarchy's Quickshell-based shell and uses Omarchy's audio commands.
+
 ## Requirements
 
 Omarchy with the Quickshell-based shell (Quattro), PipeWire with `pipewire-pulse` (for `pactl`) and `jq`. All of them ship with Omarchy.
